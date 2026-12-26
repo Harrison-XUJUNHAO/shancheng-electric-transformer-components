@@ -28,5 +28,4 @@ Beyond oil-immersed power transformer turret components, medium-voltage switchge
 - **Website:** https://www.shanchengelectric.com/
 - **Download Full Buyer Kit (ZIP):** https://www.shanchengelectric.com/files/Shancheng_Electric_Buyer_Kit_2026.zip
 - **WhatsApp:** https://wa.me/ShanChengElectric
-- **Facebook:** https://www.facebook.com/profile.php?id=100005274076876
 - **LinkedIn:** https://www.linkedin.com/in/harrison-xu-shancheng-electric/

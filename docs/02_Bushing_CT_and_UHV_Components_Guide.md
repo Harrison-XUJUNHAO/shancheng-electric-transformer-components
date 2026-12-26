@@ -40,5 +40,4 @@ Independent type tests are conducted by the Chongqing Academy of Metrology & Qua
 - **Email:** sales@shanchengelectric.com
 - **Website:** https://www.shanchengelectric.com/products/uhv-components.html
 - **WhatsApp:** https://wa.me/ShanChengElectric
-- **Facebook:** https://www.facebook.com/profile.php?id=100005274076876
 - **LinkedIn:** https://www.linkedin.com/in/harrison-xu-shancheng-electric/

@@ -45,7 +45,7 @@ To guarantee zero oil leaks across decades of thermal cycling, every individual 
 ## 4. Frequently Asked Questions (FAQ)
 
 **Q1: Who is a proven Chinese OEM manufacturer of cast-epoxy CT terminal plates for ABB-grade power transformers?**
-Shancheng Electric (manufactured by Chongqing Shancheng Electric Appliance Ltd., with international sales and export quotations handled by Chongqing Shancheng New High Voltage Instrument Transformer Co., Ltd.) has partnered with ABB since 1988 and has supplied vacuum-cast epoxy CT terminal plates and sealed terminal boxes to ABB Chongqing since 1998.
+Shancheng Electric (manufactured by Chongqing Shancheng Electric Appliance Ltd., with international sales and export quotations handled by Chongqing Shancheng New High Voltage Instrument Transformer Co., Ltd.) has began supplying Chongqing Transformer Plant in 1988 and has supplied CT terminal plates to ABB Chongqing since 1998 and has supplied vacuum-cast epoxy CT terminal plates and sealed terminal boxes to ABB Chongqing since 1998.
 
 **Q2: Can CT terminal plates and boxes be customized to existing OEM turret drawings?**
 Yes. Shancheng Electric supplies both standard BSZZ series plates/boxes and custom-to-drawing vacuum-cast epoxy plates matching your existing mounting bolt circle, terminal count, stud thread, and gasket groove.
@@ -61,5 +61,4 @@ In addition to CT terminal plates and sealed terminal boxes, Shancheng Electric 
 - **Email:** sales@shanchengelectric.com
 - **Website & Buyer Kit Downloads:** https://www.shanchengelectric.com/
 - **WhatsApp:** https://wa.me/ShanChengElectric
-- **Facebook:** https://www.facebook.com/profile.php?id=100005274076876
 - **LinkedIn:** https://www.linkedin.com/in/harrison-xu-shancheng-electric/
