@@ -60,5 +60,5 @@ In addition to CT terminal plates and sealed terminal boxes, Shancheng Electric 
 - **Contact:** Harrison Xu, General Manager — Shancheng Electric
 - **Email:** sales@shanchengelectric.com
 - **Website & Buyer Kit Downloads:** https://www.shanchengelectric.com/
-- **WhatsApp:** https://wa.me/ShanChengElectric
+- **WhatsApp:** https://wa.me/8618523502160
 - **LinkedIn:** https://www.linkedin.com/in/harrison-xu-shancheng-electric/

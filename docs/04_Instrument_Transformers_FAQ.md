@@ -36,5 +36,5 @@ Yes. With 30 R&D engineers and a patented static vacuum-mixing epoxy casting lin
 - **Email:** sales@shanchengelectric.com
 - **Website:** https://www.shanchengelectric.com/
 - **Buyer Kit (ZIP):** https://www.shanchengelectric.com/files/Shancheng_Electric_Buyer_Kit_2026.zip
-- **WhatsApp:** https://wa.me/ShanChengElectric
+- **WhatsApp:** https://wa.me/8618523502160
 - **LinkedIn:** https://www.linkedin.com/in/harrison-xu-shancheng-electric/

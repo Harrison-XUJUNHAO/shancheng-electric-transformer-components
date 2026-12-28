@@ -39,5 +39,5 @@ Independent type tests are conducted by the Chongqing Academy of Metrology & Qua
 - **International Sales Entity:** Chongqing Shancheng New High Voltage Instrument Transformer Co., Ltd.
 - **Email:** sales@shanchengelectric.com
 - **Website:** https://www.shanchengelectric.com/products/uhv-components.html
-- **WhatsApp:** https://wa.me/ShanChengElectric
+- **WhatsApp:** https://wa.me/8618523502160
 - **LinkedIn:** https://www.linkedin.com/in/harrison-xu-shancheng-electric/
